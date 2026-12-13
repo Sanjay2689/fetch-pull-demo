@@ -4,3 +4,7 @@ Tiger
 Lion
 Fox
 Wolf
+Chicken
+Goat
+Hen
+Cow
