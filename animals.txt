@@ -8,3 +8,6 @@ Chicken
 Goat
 Hen
 Cow
+Deer
+Girafee
+Zebra
