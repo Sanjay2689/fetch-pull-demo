@@ -1,0 +1,6 @@
+Dog
+Cat
+Tiger
+Lion
+Fox
+Wolf
